@@ -1,0 +1,5 @@
+/* Host must simulate full height for the grid to fill */
+:host {
+    display: block;
+    height: 100vh;
+}
